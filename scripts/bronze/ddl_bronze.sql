@@ -4,8 +4,11 @@ Create tables in bronze schema
 =============================================================
 Script Purpose:
     The script creates six bronze tables that hold raw, unmodified data loaded from two source files: 
-	CRM - crm_customers_info, crm_products_info, crm_sales_details 
-	ERP - erp_customers_az12, erp_location_a101, erp_products_categories_g1v2
+		CRM - crm_customers_info, crm_products_info, crm_sales_details.
+		ERP - erp_customers_az12, erp_location_a101, erp_products_categories_g1v2.
+
+    After each table is created, a confirmation message is printed
+    (visible in the Messages tab).
 
 Prerequisites:
 	The 'DWH' database and the 'bronze' schema must already exist prior to the script run.
