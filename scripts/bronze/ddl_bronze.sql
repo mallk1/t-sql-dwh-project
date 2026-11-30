@@ -3,7 +3,7 @@
 Create tables in bronze schema
 =============================================================
 Script Purpose:
-    The script creates six bronze tables that hold raw, unmodified data loaded from two source files: 
+    The script creates six bronze tables divided into two categories based on the source files: 
 		CRM - crm_customers_info, crm_products_info, crm_sales_details.
 		ERP - erp_customers_az12, erp_location_a101, erp_products_categories_g1v2.
 
