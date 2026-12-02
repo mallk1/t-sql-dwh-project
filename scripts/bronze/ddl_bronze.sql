@@ -46,7 +46,7 @@ CREATE TABLE bronze.crm_products_info(
 	prd_line	 NVARCHAR(50),
 	prd_start_dt DATETIME,
 	prd_end_dt	 DATETIME
-	);
+);
 PRINT '"bronze.crm_products_info" table has been created';
 GO
 
@@ -62,7 +62,7 @@ CREATE TABLE bronze.crm_sales_details(
 	sls_sales    INT,
 	sls_quantity INT,
 	sls_price    INT
-	);
+);
 PRINT '"bronze.crm_sales_details" table has been created';
 GO
 
@@ -73,7 +73,7 @@ CREATE TABLE bronze.erp_customers_az12(
 	cid	  NVARCHAR(50),
 	bdate DATE,
 	gen	  NVARCHAR(50)
-	);
+);
 PRINT '"bronze.erp_customers_az12" table has been created';
 GO
 
@@ -82,7 +82,7 @@ IF OBJECT_ID ('bronze.erp_locations_a101', 'U') IS NOT NULL
 CREATE TABLE bronze.erp_locations_a101(
 	cid   NVARCHAR(50),
 	cntry NVARCHAR(50)
-	);
+);
 PRINT '"bronze.erp_locations_a101" table has been created';
 GO
 
@@ -93,6 +93,6 @@ CREATE TABLE bronze.erp_products_catalog_g1v2(
 	cate		NVARCHAR(50),
 	subcat		NVARCHAR(50),
 	maintenance NVARCHAR(50)
-	);
+);
 PRINT '"bronze.erp_products_catalog_g1v2" table has been created';
 GO
