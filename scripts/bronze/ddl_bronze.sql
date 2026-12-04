@@ -7,7 +7,7 @@ Script Purpose:
 		CRM - crm_customers_info, crm_products_info, crm_sales_details.
 		ERP - erp_customers_az12, erp_locations_a101, erp_products_catalog_g1v2.
 
-    After each table is created, a confirmation message is printed
+    After table creation, a confirmation message is printed
     (visible in the Messages tab).
 
 Prerequisites:
@@ -21,7 +21,7 @@ WARNING:
 USE DWH;
 GO
 
----------------------------------------------CREATE TABLES FROM THE CRM SOURCE FILE---------------------------------------------
+---------------------------------------------CREATE TABLES BASED ON THE CRM SOURCE FILE---------------------------------------------
 IF OBJECT_ID ('bronze.crm_customers_info', 'U') IS NOT NULL
 	DROP TABLE bronze.crm_customers_info;
 CREATE TABLE bronze.crm_customers_info(
@@ -66,7 +66,7 @@ CREATE TABLE bronze.crm_sales_details(
 PRINT '"bronze.crm_sales_details" table has been created';
 GO
 
----------------------------------------------CREATE TABLES FROM THE ERP SOURCE FILE---------------------------------------------
+---------------------------------------------CREATE TABLES BASED ON THE ERP SOURCE FILE---------------------------------------------
 IF OBJECT_ID ('bronze.erp_customers_az12', 'U') IS NOT NULL
 	DROP TABLE bronze.erp_customers_az12;
 CREATE TABLE bronze.erp_customers_az12(
