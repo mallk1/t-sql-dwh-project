@@ -3,7 +3,7 @@
 Stored Procedure: Load data to tables in silver layer (Bronze -> Silver)
 ========================================================================
 Script Purpose:
-    The stored procedure performs ETL (Extract, Transform, Load) process from six bronze table to six silver tables (see data flow diagram).
+    The stored procedure performs ETL (Extract, Transform, Load) process from six bronze tables to six silver tables (see data flow diagram).
 	The silver tables hold cleansed, enriched, and transformed data. 
     For each table, messages report truncation, data insertion, and load duration.
     A final message reports completion and the total load duration.
