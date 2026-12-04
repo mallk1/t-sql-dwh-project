@@ -4,7 +4,7 @@ Stored Procedure: Load data to tables in bronze layer (Source -> Bronze)
 =============================================================
 Script Purpose:
     The stored procedure fully (re)loads data to six bronze tables from the source CSV files.
-	  The tables hold raw, unmodified data that mirrors the source files 1:1. 
+	The tables hold raw, unmodified data that mirrors the source files 1:1. 
     For each table, messages report truncation, data insertion, and load duration.
     A final message reports completion and the total load duration.
 
@@ -27,7 +27,7 @@ BEGIN
 			@batch_start_time AS DATETIME,
 			@batch_end_time   AS DATETIME;
 	BEGIN TRY
-	SET @batch_start_time = GETDATE();
+		SET @batch_start_time = GETDATE();
 		PRINT '======================================================';
 		PRINT 'Loading Bronze Layer';
 		PRINT '======================================================';
@@ -50,7 +50,7 @@ BEGIN
 			TABLOCK
 		);
 		SET @end_time = GETDATE();
-		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' seconds <<';
+		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' second(s) <<';
 		PRINT '-----------------';
 
 		SET @start_time = GETDATE();
@@ -66,7 +66,7 @@ BEGIN
 			TABLOCK
 		);
 		SET @end_time = GETDATE();
-		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' seconds <<';
+		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' second(s) <<';
 		PRINT '-----------------';
 
 		SET @start_time = GETDATE();
@@ -82,7 +82,7 @@ BEGIN
 			TABLOCK
 		);
 		SET @end_time = GETDATE();
-		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' seconds <<';
+		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' second(s) <<';
 		PRINT '-----------------';
 
 --------------------------------------------- FULL DATA (RE)LOAD TO ERP TABLES IN BRONZE LAYER---------------------------------------------
@@ -103,7 +103,7 @@ BEGIN
 			TABLOCK
 		);
 		SET @end_time = GETDATE();
-		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' seconds <<';
+		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' second(s) <<';
 		PRINT '-----------------';
 
 		SET @start_time = GETDATE();
@@ -119,7 +119,7 @@ BEGIN
 			TABLOCK
 		);
 		SET @end_time = GETDATE();
-		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' seconds <<';
+		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' second(s) <<';
 		PRINT '-----------------';
 
 		SET @start_time = GETDATE();
@@ -135,14 +135,15 @@ BEGIN
 			TABLOCK
 		);
 		SET @end_time = GETDATE();
-		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' seconds <<';
+		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' second(s) <<';
 		PRINT '-----------------';
 
-	SET @batch_end_time = GETDATE();
-	PRINT '======================================================';
-	PRINT 'Bronze layer load is completed';
-	PRINT '>> Total load duration: ' + CAST(DATEDIFF(second, @batch_start_time, @batch_end_time) AS NVARCHAR) + ' seconds <<';
-	PRINT '======================================================';
+		SET @batch_end_time = GETDATE();
+		PRINT '======================================================';
+		PRINT 'Bronze layer load is completed';
+		PRINT '>> Total load duration: ' + CAST(DATEDIFF(second, @batch_start_time, @batch_end_time) AS NVARCHAR) + ' second(s) <<';
+		PRINT '======================================================';
+	
 	END TRY
 	BEGIN CATCH 
 		PRINT '======================================================';
