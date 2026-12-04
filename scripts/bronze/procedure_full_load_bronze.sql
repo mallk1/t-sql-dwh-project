@@ -1,7 +1,7 @@
 /*
-=============================================================
+========================================================================
 Stored Procedure: Load data to tables in bronze layer (Source -> Bronze)
-=============================================================
+========================================================================
 Script Purpose:
     The stored procedure fully (re)loads data to six bronze tables from the source CSV files.
 	The tables hold raw, unmodified data that mirrors the source files 1:1. 
