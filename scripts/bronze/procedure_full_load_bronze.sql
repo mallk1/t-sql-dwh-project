@@ -22,17 +22,17 @@ GO
 
 CREATE OR ALTER PROCEDURE bronze.load_bronze AS
 BEGIN
-	DECLARE @start_time AS DATETIME, 
-			@end_time AS DATETIME,
+	DECLARE @start_time 	  AS DATETIME, 
+			@end_time 		  AS DATETIME,
 			@batch_start_time AS DATETIME,
-			@batch_end_time AS DATETIME;
+			@batch_end_time   AS DATETIME;
 	BEGIN TRY
 	SET @batch_start_time = GETDATE();
 		PRINT '======================================================';
 		PRINT 'Loading Bronze Layer';
 		PRINT '======================================================';
 
----------------------------------------------FULL DATA (RE)LOAD TO CRM TABLES---------------------------------------------
+---------------------------------------------FULL DATA (RE)LOAD TO CRM TABLES IN BRONZE LAYER---------------------------------------------
 		PRINT '------------------------------------------------------';
 		PRINT 'Loading CRM Tables';
 		PRINT '------------------------------------------------------';
@@ -85,7 +85,7 @@ BEGIN
 		PRINT '>> Load duration: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR) + ' seconds <<';
 		PRINT '-----------------';
 
---------------------------------------------- FULL DATA (RE)LOAD TO ERP TABLES---------------------------------------------
+--------------------------------------------- FULL DATA (RE)LOAD TO ERP TABLES IN BRONZE LAYER---------------------------------------------
 		PRINT '------------------------------------------------------';
 		PRINT 'Loading ERP Tables';
 		PRINT '------------------------------------------------------';
@@ -156,6 +156,6 @@ BEGIN
 END;
 GO
 
----------------------------------------------EXECUTION OF THE STORED PROCEDURE---------------------------------------------
+---------------------------------------------EXECUTION OF THE STORED PROCEDURE IN BRONZE LAYER---------------------------------------------
 EXEC bronze.load_bronze;
 GO
