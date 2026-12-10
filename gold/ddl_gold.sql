@@ -10,13 +10,13 @@ Script Purpose:
     enriched dataset ready for business use.
 
 Prerequisites:
-	- The 'DWH' database must exist.
+  - The 'DWH' database must exist.
   - The source tables in the 'silver' schema must exist and be populated. 
   - The 'gold' schema must be exist. 
 
 Note:
-	Rerunning this script redefines the gold views. No data is deleted.
-  The dimensions are created before the fact as gold.fact_sales depends on them.
+    Rerunning this script redefines the gold views. No data is deleted.
+    The dimensions are created before the fact as gold.fact_sales depends on them.
 */
 
 -- Switch to the DWH database
