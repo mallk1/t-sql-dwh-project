@@ -42,4 +42,4 @@ This project is licensed under the MIT License.
 Hi there! My name is Jan, an aspiring Data Professional, trying to break into the fascinating world of the data engineering. 
 
 ## Connect🤝 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/jnmlk/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jnmlk/)
