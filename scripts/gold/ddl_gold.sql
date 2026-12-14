@@ -34,14 +34,6 @@ SELECT
     ci.cst_first_name                       AS first_name,
     ci.cst_last_name                        AS last_name,
     cu.birth_date                           AS birth_date,
-    CASE 
-        WHEN cu.birth_date IS NULL THEN 'n/a'
-        ELSE CONVERT(VARCHAR(3), DATEDIFF(YEAR, cu.birth_date, GETDATE()) - 
-            CASE 
-                WHEN DATEADD(YEAR, DATEDIFF(YEAR, cu.birth_date, GETDATE()), cu.birth_date) > GETDATE() THEN 1 
-                ELSE 0 
-                END)
-    END                                     AS age,
     lo.country                              AS country,
     ci.cst_marital_status                   AS marital_status,
     CASE
