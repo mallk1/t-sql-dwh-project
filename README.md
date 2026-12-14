@@ -39,4 +39,4 @@ These insights provide stakeholders with important business metrics, allowing st
 This project is licensed under the MIT License.
 
 ## About🙋‍♂️
-Hi there! My name is Jan, a would-be Data Professional, trying to break into the fascinating world of the data engineering. 
+Hi there! My name is Jan, an aspiring Data Professional, trying to break into the fascinating world of the data engineering. 
