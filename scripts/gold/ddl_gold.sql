@@ -12,7 +12,7 @@ Script Purpose:
 Prerequisites:
   - The 'DWH' database must exist.
   - The source tables in the 'silver' schema must exist and be populated. 
-  - The 'gold' schema must be exist. 
+  - The 'gold' schema must exist. 
 
 Note:
     Rerunning this script redefines the gold views. No data is deleted.
