@@ -3,7 +3,7 @@
 Welcome to the **DWH and Analytics Project** repository! 
 The idea of the project is to demonstrate data warehousing and analytics solution aimed at building a DWH and generating actionable insights. 
 
-**Disclaimer: This project is inspired by Baraa Khatib Salkini's course on Building a Modern Data Warehouse - Data Engineering Bootcamp available at udemy.com.**
+**Disclaimer: This project is inspired by Baraa Khatib Salkini's course on Building a Modern Data Warehouse - Data Engineering Bootcamp available at [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=9GVqKuTVANE&list=PLNcg_FV9n7qZ4Ym8ZriYT6WF8TaC2e_R7&index=3) or [![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/course/building-a-modern-data-warehouse-data-engineering-bootcamp/).**
 
 ---
 
